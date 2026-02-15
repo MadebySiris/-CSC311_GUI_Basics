@@ -1,0 +1,28 @@
+/* Main label styling with rotation */
+.name-label {
+    -fx-font-family: "Bell MT";
+    -fx-text-fill: #2c3e50;
+    -fx-rotate: -15;
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.3), 10, 0, 2, 2);
+}
+
+/* Button styling */
+.styled-button {
+    -fx-background-color: #3498db;
+    -fx-text-fill: white;
+    -fx-font-size: 14px;
+    -fx-padding: 10 20 10 20;
+    -fx-background-radius: 5;
+    -fx-cursor: hand;
+}
+
+.styled-button:hover {
+    -fx-background-color: #2980b9;
+    -fx-scale-x: 1.05;
+    -fx-scale-y: 1.05;
+}
+
+/* Pane background */
+.root-pane {
+    -fx-background-color: linear-gradient(to bottom, #ecf0f1, #bdc3c7);
+}
